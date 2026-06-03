@@ -12,6 +12,7 @@
       "strict": false,
       "skills": [
         "./skills/docs-search",
+        "./skills/appintoss-pr-review",
         "./skills/project-validator"
       ]
     }
